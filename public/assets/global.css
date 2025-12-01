@@ -1,0 +1,102 @@
+/* Page d'accueil */
+.home-page {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.home-page h1 {
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.play-button {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #3273dc;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Game Center */
+.game-center {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.game-center h1 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.game-center select {
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    width: 250px;
+}
+
+.game-center button {
+    padding: 10px 30px;
+    font-size: 16px;
+    background: #3273dc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+.leaderboard-link {
+    display: inline-block;
+    padding: 10px 30px;
+    background: #f5f5f5;
+    color: #333;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Grille de cartes */
+.cards-grid {
+    display: grid;
+    gap: 10px;
+    margin: 20px auto;
+    justify-content: center;
+}
+
+.cards-grid[data-pairs="3"] {
+    grid-template-columns: repeat(3, 100px);
+}
+
+.cards-grid[data-pairs="6"] {
+    grid-template-columns: repeat(4, 100px);
+}
+
+.cards-grid[data-pairs="12"] {
+    grid-template-columns: repeat(6, 100px);
+}
+
+/* Cartes */
+.card {
+    width: 100px;
+    height: 100px;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    text-decoration: none;
+}
+
+.card-hidden {
+    background: lightgray;
+}
+
+.card-flipped {
+    background: white;
+}
+
+.card-matched {
+    background: lightgreen;
+}
